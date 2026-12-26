@@ -1,19 +1,14 @@
-# A Finger of Luck — Moroccan Psychological Card Horror
+# A Finger of Luck
 
-[![Play on itch.io](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yassir001.itch.io/a-finger-of-luck)
-[![Engine](https://img.shields.io/badge/Engine-Unity%206-black?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
-[![Render Pipeline](https://img.shields.io/badge/Pipeline-Universal%20RP%20(URP)-blue?style=for-the-badge)](https://unity.com/srp/universal-render-pipeline)
-[![Genre](https://img.shields.io/badge/Genre-Psychological%20Card%20Horror-darkred?style=for-the-badge)](https://yassir001.itch.io/a-finger-of-luck)
+A psychological card horror game inspired by Blackjack.
 
-> *"In a dimly lit backroom, an enigmatic dealer deals the cards. Money is only the starting bet—when your pockets run dry, the table demands your fingers."*
+- Dealer state machine, debt and narrative mechanics
+- Unity 6 and retro visuals
 
-**A Finger of Luck** (*Moroccan Blackjack*) is a tension-filled psychological card horror game that reimagines classic 21 with high-stakes physiological consequences (inspired by *Inscryption* and *Buckshot Roulette*). 
+[Play on itch.io](https://yassir001.itch.io/a-finger-of-luck)
 
-Trapped in a grim Moroccan den, players face off against a merciless dealer in a deadly game of Blackjack where the currency is debt, blood, and physical sacrifice.
-
-🎮 **[Play on itch.io](https://yassir001.itch.io/a-finger-of-luck)**
-
----
+<details>
+<summary>Technical documentation</summary>
 
 ## 🎲 Core Mechanics & Features
 
@@ -126,6 +121,8 @@ Assets/
 **Yassir ESSABAHY**  
 * Solo Indie Game Developer & 3D Artist  
 * itch.io: [yassir001.itch.io](https://yassir001.itch.io/)  
-* Portfolio: [yessirdev.vercel.app](https://yessirdev.vercel.app)  
+* Portfolio: [yassir-essabbahy.cv](https://yassir-essabbahy.cv)  
 * LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)  
 * Instagram: [@thats_yessir](https://www.instagram.com/thats_yessir)
+
+</details>
